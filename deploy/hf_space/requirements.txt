@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+transformers
+opencv-python-headless
+pillow
+numpy
+safetensors

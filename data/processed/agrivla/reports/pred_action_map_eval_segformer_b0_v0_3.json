@@ -1,0 +1,58 @@
+{
+  "project": "AgriVLA",
+  "version": "v0.3_eval",
+  "task": "predicted_action_map_evaluation",
+  "gt_action_dir": "data/processed/agrivla/action_maps/pred_segformer_b0_v0_2",
+  "pred_action_dir": "data/processed/agrivla/action_maps/pred_segformer_b0_v0_2",
+  "match_distance_px": 50,
+  "splits": {
+    "val": {
+      "summary": {
+        "split": "val",
+        "num_pred_files": 211,
+        "num_evaluated": 0,
+        "gt_actions": 0,
+        "pred_actions": 0,
+        "matched_actions": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "type_matches": 0,
+        "safe_matches": 0,
+        "caution_matches": 0,
+        "blocked_matches": 0,
+        "distance_sum_px": 0.0,
+        "match_distance_px": 50,
+        "action_precision": 0.0,
+        "action_recall": 0.0,
+        "action_f1": 0.0,
+        "action_type_accuracy": 0.0,
+        "mean_matched_distance_px": null
+      },
+      "records": []
+    },
+    "test": {
+      "summary": {
+        "split": "test",
+        "num_pred_files": 228,
+        "num_evaluated": 0,
+        "gt_actions": 0,
+        "pred_actions": 0,
+        "matched_actions": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "type_matches": 0,
+        "safe_matches": 0,
+        "caution_matches": 0,
+        "blocked_matches": 0,
+        "distance_sum_px": 0.0,
+        "match_distance_px": 50,
+        "action_precision": 0.0,
+        "action_recall": 0.0,
+        "action_f1": 0.0,
+        "action_type_accuracy": 0.0,
+        "mean_matched_distance_px": null
+      },
+      "records": []
+    }
+  }
+}

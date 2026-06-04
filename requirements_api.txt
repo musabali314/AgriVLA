@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+transformers
+opencv-python
+pillow
+numpy
+tqdm
+safetensors

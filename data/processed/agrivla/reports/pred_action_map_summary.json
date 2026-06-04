@@ -1,0 +1,41 @@
+{
+  "project": "AgriVLA",
+  "version": "v0.3",
+  "source_predictions": "data/processed/agrivla/predictions/segformer_b0_cropweed_v0_2",
+  "output_action_maps": "data/processed/agrivla/action_maps/pred_segformer_b0_v0_2",
+  "output_visualizations": "data/processed/agrivla/visualizations/pred_action_map_overlays_v0_2",
+  "parameters": {
+    "tool_radius_px": 25,
+    "crop_protection_radius_px": 80,
+    "high_risk_margin_px": 80,
+    "medium_risk_margin_px": 140,
+    "min_crop_component_area_px": 120,
+    "min_weed_component_area_px": 25,
+    "weed_merge_kernel_size": 5,
+    "crop_merge_kernel_size": 7,
+    "weed_duplicate_suppression_px": 25,
+    "max_weed_actions_per_image": 60
+  },
+  "splits": [
+    {
+      "split": "val",
+      "num_items": 227,
+      "num_action_maps_created": 211,
+      "total_crop_components": 396,
+      "total_weed_components": 2472,
+      "total_safe_actions": 2265,
+      "total_caution_actions": 96,
+      "total_blocked_actions": 111
+    },
+    {
+      "split": "test",
+      "num_items": 251,
+      "num_action_maps_created": 228,
+      "total_crop_components": 602,
+      "total_weed_components": 2257,
+      "total_safe_actions": 1984,
+      "total_caution_actions": 130,
+      "total_blocked_actions": 143
+    }
+  ]
+}

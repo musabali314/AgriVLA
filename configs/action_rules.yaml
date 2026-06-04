@@ -1,0 +1,16 @@
+action_rules:
+  default_tool_radius_px: 18
+  crop_protection_radius_px: 40
+  min_weed_area_px: 25
+
+actions:
+  remove_weed:
+    target: weed
+    protect: crop
+    output:
+      - target_mask
+      - stem_point
+      - action_point
+      - crop_no_go_zones
+      - safety_margin
+      - risk_level

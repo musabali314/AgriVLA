@@ -1,0 +1,22 @@
+dataset:
+  name: CropAndWeed
+  root: data/raw/cropandweed
+  images: data/raw/cropandweed/images
+  bboxes: data/raw/cropandweed/bboxes
+  label_ids: data/raw/cropandweed/labelIds
+  params: data/raw/cropandweed/params
+
+variants:
+  raw: CropAndWeed
+  binary: CropOrWeed2
+  crop_plus_weed: CropsOrWeed9
+  fine: Fine24
+
+downloads:
+  required_v0_1:
+    - cropandweed_annotations.tar
+    - cropandweed_images1of4.tar
+  later:
+    - cropandweed_images2of4.tar
+    - cropandweed_images3of4.tar
+    - cropandweed_images4of4.tar

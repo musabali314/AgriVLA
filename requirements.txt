@@ -1,0 +1,14 @@
+requests
+tqdm
+numpy
+pandas
+opencv-python
+Pillow
+matplotlib
+pyyaml
+scikit-image
+scipy
+torch
+torchvision
+transformers
+accelerate

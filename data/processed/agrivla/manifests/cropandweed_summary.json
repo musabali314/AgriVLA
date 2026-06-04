@@ -1,0 +1,37 @@
+{
+  "num_images": 2000,
+  "variants": {
+    "CropAndWeed": {
+      "images_with_bboxes": 2000,
+      "images_with_eval_bboxes": 0,
+      "images_with_masks": 2000,
+      "total_instances": 27787,
+      "total_eval_instances": 0,
+      "total_stems_inside_bboxes": 27787
+    },
+    "CropOrWeed2": {
+      "images_with_bboxes": 1737,
+      "images_with_eval_bboxes": 2000,
+      "images_with_masks": 1737,
+      "total_instances": 19746,
+      "total_eval_instances": 27787,
+      "total_stems_inside_bboxes": 19746
+    },
+    "CropsOrWeed9": {
+      "images_with_bboxes": 1737,
+      "images_with_eval_bboxes": 2000,
+      "images_with_masks": 1737,
+      "total_instances": 19746,
+      "total_eval_instances": 27787,
+      "total_stems_inside_bboxes": 19746
+    },
+    "Fine24": {
+      "images_with_bboxes": 0,
+      "images_with_eval_bboxes": 0,
+      "images_with_masks": 0,
+      "total_instances": 0,
+      "total_eval_instances": 0,
+      "total_stems_inside_bboxes": 0
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "project": "AgriVLA",
+  "training_version": "two_stage_v0_7",
+  "stage": "vegetation",
+  "model": "SegFormer-B0",
+  "model_source": "models\\checkpoints\\vegetation_b0",
+  "output_dir": "models/checkpoints/vegetation_b0",
+  "image_size": 384,
+  "batch_size": 4,
+  "epochs": 4,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "random_seed": 42,
+  "train_images": 1259,
+  "val_images": 227,
+  "foreground_crop_prob": 0.75,
+  "augmentations": {
+    "horizontal_flip": 0.5,
+    "vertical_flip": 0.15,
+    "small_rotation": 0.25,
+    "brightness_contrast_color": 0.55,
+    "blur": 0.12,
+    "noise": 0.12
+  },
+  "id2label": {
+    "0": "background",
+    "1": "vegetation"
+  },
+  "epochs_history": [
+    {
+      "epoch": 1,
+      "train": {
+        "loss": 0.12611028697519075,
+        "ce_loss": 0.06881919208440988,
+        "dice_loss": 0.23250804444154102
+      },
+      "val": {
+        "background_iou": 0.9863622998401737,
+        "background_recall": 0.9883515790145786,
+        "background_precision": 0.9979429539939368,
+        "background_target_pixels": 570555.8947368421,
+        "background_pred_pixels": 565221.5263157894,
+        "vegetation_iou": 0.5945768896411976,
+        "vegetation_recall": 0.832065262287064,
+        "vegetation_precision": 0.6674805303262332,
+        "vegetation_target_pixels": 16681.157894736843,
+        "vegetation_pred_pixels": 22015.526315789473,
+        "mean_iou": 0.7904695947406855,
+        "mean_recall": 0.9102084206508214,
+        "mean_precision": 0.832711742160085,
+        "loss": 0.15868489673001723,
+        "ce_loss": 0.05755762187273879,
+        "dice_loss": 0.3464927014551665
+      },
+      "selection_score": 0.6922785482042579
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "loss": 0.12025443696313434,
+        "ce_loss": 0.06421291784398139,
+        "dice_loss": 0.22433155278364816
+      },
+      "val": {
+        "background_iou": 0.9873393185541363,
+        "background_recall": 0.9896723646111819,
+        "background_precision": 0.9975953604915337,
+        "background_target_pixels": 570555.8947368421,
+        "background_pred_pixels": 566142.1052631579,
+        "vegetation_iou": 0.6055448396143104,
+        "vegetation_recall": 0.824551896127607,
+        "vegetation_precision": 0.6860689998808203,
+        "vegetation_target_pixels": 16681.157894736843,
+        "vegetation_pred_pixels": 21094.947368421053,
+        "mean_iou": 0.796442079084223,
+        "mean_recall": 0.9071121303693941,
+        "mean_precision": 0.8418321801861771,
+        "loss": 0.15390005465923695,
+        "ce_loss": 0.059280691746001445,
+        "dice_loss": 0.32962173850912796
+      },
+      "selection_score": 0.6983021414472661
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "loss": 0.11393284147220945,
+        "ce_loss": 0.06175025062014659,
+        "dice_loss": 0.21084337513598184
+      },
+      "val": {
+        "background_iou": 0.9867422017746317,
+        "background_recall": 0.9885381542467558,
+        "background_precision": 0.9981433375442551,
+        "background_target_pixels": 570555.8947368421,
+        "background_pred_pixels": 565202.7719298246,
+        "vegetation_iou": 0.6041985705765248,
+        "vegetation_recall": 0.8693851485922142,
+        "vegetation_precision": 0.6558721646540846,
+        "vegetation_target_pixels": 16681.157894736843,
+        "vegetation_pred_pixels": 22034.280701754386,
+        "mean_iou": 0.795470386175578,
+        "mean_recall": 0.9289616514194851,
+        "mean_precision": 0.82700775109917,
+        "loss": 0.15013528987765312,
+        "ce_loss": 0.05438879109804698,
+        "dice_loss": 0.32795022977025884
+      },
+      "selection_score": 0.707348591697528
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "loss": 0.11188298261591366,
+        "ce_loss": 0.06283667065380584,
+        "dice_loss": 0.20296899872639823
+      },
+      "val": {
+        "background_iou": 0.9871273305174763,
+        "background_recall": 0.9890388862107541,
+        "background_precision": 0.998029801005021,
+        "background_target_pixels": 570555.8947368421,
+        "background_pred_pixels": 565553.2807017544,
+        "vegetation_iou": 0.616055469435666,
+        "vegetation_recall": 0.8545453745702807,
+        "vegetation_precision": 0.6801949464583393,
+        "vegetation_target_pixels": 16681.157894736843,
+        "vegetation_pred_pixels": 21683.77192982456,
+        "mean_iou": 0.8015913999765716,
+        "mean_recall": 0.921792130390518,
+        "mean_precision": 0.8391123737316803,
+        "loss": 0.14556105271504635,
+        "ce_loss": 0.05336842077718884,
+        "dice_loss": 0.3167759475477955
+      },
+      "selection_score": 0.7123548316373158
+    }
+  ],
+  "best_epoch": 4,
+  "best_selection_score": 0.7123548316373158,
+  "best_metrics": {
+    "background_iou": 0.9871273305174763,
+    "background_recall": 0.9890388862107541,
+    "background_precision": 0.998029801005021,
+    "background_target_pixels": 570555.8947368421,
+    "background_pred_pixels": 565553.2807017544,
+    "vegetation_iou": 0.616055469435666,
+    "vegetation_recall": 0.8545453745702807,
+    "vegetation_precision": 0.6801949464583393,
+    "vegetation_target_pixels": 16681.157894736843,
+    "vegetation_pred_pixels": 21683.77192982456,
+    "mean_iou": 0.8015913999765716,
+    "mean_recall": 0.921792130390518,
+    "mean_precision": 0.8391123737316803,
+    "loss": 0.14556105271504635,
+    "ce_loss": 0.05336842077718884,
+    "dice_loss": 0.3167759475477955
+  },
+  "training_time_sec": 7798.532854795456
+}
