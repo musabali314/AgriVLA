@@ -12,6 +12,10 @@ field image
 → web demo
 ```
 
+<img width="1920" height="1088" alt="image" src="https://github.com/user-attachments/assets/94b6bdca-742c-4b6c-ae09-ff14cb98db4a" />
+<img width="1920" height="1088" alt="image" src="https://github.com/user-attachments/assets/c0019248-5091-4ee7-936b-e937dd2894eb" />
+
+
 The current system uses a two-stage SegFormer pipeline, a rule-based crop-safe action planner, a FastAPI backend, and a React/Vite frontend.
 
 ---
